@@ -1,6 +1,6 @@
 ---
 
-# README 2 — Spam Email Classifier
+#  Spam Message Classifier
 
 ```md
 # Spam Email / Message Classifier
