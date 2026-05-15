@@ -1,0 +1,9 @@
+message,label
+"Win money now",spam
+"Congratulations you won a prize",spam
+"Call me when you are free",ham
+"Are we meeting today?",ham
+"Claim your free reward",spam
+"Please send the report",ham
+"Limited offer buy now",spam
+"Let’s go for lunch",ham
